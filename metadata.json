@@ -1,0 +1,6 @@
+{
+  "name": "On-Site Electronics Inc. (OSE)",
+  "description": "Modern, trustworthy technology services, computer repair, IT support and sales for On-Site Electronics Inc., serving Boxford MA and surrounding communities since 1985.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
